@@ -1767,3 +1767,47 @@ html, body{
   );
   color: white;
 }
+
+.christmas-banner {
+  margin: 12px 20px;
+  padding: 18px 24px;
+  border-radius: 18px;
+  text-align: center;
+  background: linear-gradient(110deg, #fff0f7, #f0edff);
+  border: 1px solid #f2c9e2;
+  box-shadow: 0 4px 14px rgba(30, 35, 60, 0.06);
+}
+
+.christmas-label {
+  display: inline-block;
+  color: #c02670;
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.christmas-banner h2 {
+  margin: 4px 0;
+  color: #17213a;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.christmas-banner p {
+  margin: 6px 0 0;
+  color: #39445b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .christmas-banner {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .christmas-banner h2 {
+    font-size: 19px;
+  }
+}
